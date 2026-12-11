@@ -17,7 +17,7 @@
 <figure class="{{ gallery_layout }} {{ include.class }}">
   {% for img in gallery %}
     {% if img.url %}
-      <a href=
+      <a {% if img.ratio %}style="--ratio: {{ img.ratio }}"{% endif %} href=
         {% if img.url contains "://" %}
           "{{ img.url }}"
         {% else %}
@@ -34,7 +34,7 @@
           alt="{% if img.alt %}{{ img.alt }}{% endif %}">
       </a>
     {% else %}
-      <img src=
+      <img {% if img.ratio %}style="--ratio: {{ img.ratio }}"{% endif %} src=
         {% if img.image_path contains "://" %}
           "{{ img.image_path }}"
         {% else %}

@@ -9,56 +9,78 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **2026 – present: Researcher, Collaborative Robotics**
+  * Eurecat (Fundació Eurecat), Barcelona, Spain
+  * Design of robotic applications for agriculture and battery/electrical recycling
+  * Deployment of AI and computer vision algorithms
+  * Writing and execution of European projects
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* **2023 – present: Co-Founder (former CEO)**
+  * ROBOSECT srl, spin-off of the University of Bologna, Bologna, Italy
+  * Design of a dual-arm robotic platform for quality control of electrical control panels
+  * Design of ML tasks (OCR, object detection, instance segmentation) and deployment on embedded devices (NVIDIA Jetson)
+  * Management of funding activities, project proposals and business development
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+* **Mar. 2023 – Sep. 2023: Visiting Researcher**
+  * NAVER LABS Europe, Grenoble, France
+  * Development of an NVIDIA Isaac Sim-based simulation for cloth-like objects
+
+* **Oct. 2022 – Nov. 2022: Visiting Researcher**
+  * Technical University of Munich (TUM), Munich, Germany
+  * Simulation environments and reinforcement learning (Stable-Baselines3) for deformable linear object manipulation
+
+* **Nov. 2020 – Nov. 2025: Ph.D. Candidate and Postdoctoral Researcher**
+  * University of Bologna, Bologna, Italy
+  * Research activities for the [REMODEL](https://cordis.europa.eu/project/id/870133) and [INTELLIMAN](https://cordis.europa.eu/project/id/101070136) European projects
+  * Machine learning perception of deformable linear objects
+  * Robot learning for deformable object manipulation
+  * Development of robotic platforms for industrial applications
+
+Education
+======
+* Ph.D. in Artificial Intelligence for Industry 4.0, University of Bologna
+  * Thesis: "Robotic Learning for Perception and Manipulation of Deformable Objects"
+* M.Sc. in Automation Engineering, University of Bologna, 2018 – 2020, 110/110 with honors
+  * Thesis: "Motion and trajectory planning for a robotic manipulation of deformable electrical wires"
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Programming:** Python, C++, ROS
+* **Machine learning:** PyTorch, computer vision, LLMs, foundation models, robot learning, reinforcement learning
+* **Simulation:** Isaac Sim, Gazebo, PyBullet
+* **Design:** CAD (SolidWorks, Creo), rapid prototyping
+
+Teaching
+======
+  <ul>{% for post in site.teaching reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+
+Mentoring
+======
+* Co-supervisor of more than 10 master's thesis students on industrial and research applications
+* Robotics teaching for middle-school and high-school students
+
+Communication and dissemination
+======
+* Pitching of business plans and start-up projects
+* Grant writing and reviewing
+* Oral presentations at several international conferences
+
+Languages
+======
+* Italian (native)
+* English (C1, IELTS)
+* French (basic)
+
+Patents
+======
+* Italian Patent No. 102023000014613
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams

@@ -244,6 +244,27 @@ figure {
       width: 100%;
     }
   }
+
+  /* One row of images with equal height: each image gets a width
+     proportional to its aspect ratio (set "ratio: width/height" per image) */
+  &.justified {
+    column-gap: 0.75em;
+
+    > a,
+    > img {
+      width: 100%;
+
+      @include breakpoint($small) {
+        flex: var(--ratio, 1) 1 0;
+        width: auto;
+        min-width: 0;
+      }
+    }
+
+    figcaption {
+      width: 100%;
+    }
+  }
 }
 
 /* Figure captions */

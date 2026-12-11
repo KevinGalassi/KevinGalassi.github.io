@@ -12,8 +12,27 @@
   {% assign title = post.title %}
 {% endif %}
 
+{% comment %} List view: show the post's own teaser as a thumbnail beside the text {% endcomment %}
+{% if include.type != "grid" and post.header.teaser %}
+  {% assign list_thumb = true %}
+{% else %}
+  {% assign list_thumb = false %}
+{% endif %}
+
 <div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="archive__item{% if list_thumb %} archive__item--thumb{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
+    {% if list_thumb %}
+      <a class="archive__item-thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true">
+        <img src=
+          {% if teaser contains "://" %}
+            "{{ teaser }}"
+          {% else %}
+            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
+          {% endif %}
+          alt="" loading="lazy">
+      </a>
+      <div class="archive__item-body">
+    {% endif %}
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -57,7 +76,10 @@
         paperurl=post.paperurl
         slidesurl=post.slidesurl
         bibtexurl=post.bibtexurl
-    %}    
+    %}
 
+    {% if list_thumb %}
+      </div>
+    {% endif %}
   </article>
 </div>

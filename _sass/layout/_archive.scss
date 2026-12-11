@@ -74,6 +74,43 @@
   }
 }
 
+/* List item with a thumbnail beside the text (posts with header.teaser) */
+.archive__item--thumb {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+
+  @include breakpoint($small) {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.25em;
+  }
+
+  .archive__item-thumb {
+    flex: 0 0 auto;
+    width: 100%;
+    border-radius: $border-radius;
+    overflow: hidden;
+
+    @include breakpoint($small) {
+      width: 180px;
+      margin-top: 1.25em;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+  }
+
+  .archive__item-body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
 .archive__item:hover {
   .archive__item-teaser {
     box-shadow: 0 0 10px rgba(#000, 0.25);
