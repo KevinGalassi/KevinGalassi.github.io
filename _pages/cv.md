@@ -13,11 +13,11 @@ Work experience
 ======
 * **2026 – present: Researcher, Collaborative Robotics**
   * Eurecat (Fundació Eurecat), Barcelona, Spain
-  * Design of robotic applications for agriculture and battery/electrical recycling
-  * Deployment of AI and computer vision algorithms
+  * Disassembly of automotive battery packs: thermal imaging inspection, semantic segmentation, and screw classification and identification
+  * Agritech robotics for pruning, thinning and picking: collision detection, robot motion planning and semantic segmentation
   * Writing and execution of European projects
 
-* **2023 – present: Co-Founder (former CEO)**
+* **2023 – present: Co-Founder**
   * ROBOSECT srl, spin-off of the University of Bologna, Bologna, Italy
   * Design of a dual-arm robotic platform for quality control of electrical control panels
   * Design of ML tasks (OCR, object detection, instance segmentation) and deployment on embedded devices (NVIDIA Jetson)
@@ -72,8 +72,8 @@ Communication and dissemination
 Languages
 ======
 * Italian (native)
-* English (C1, IELTS)
-* French (basic)
+* English (C1)
+* Spanish (A2, self-assessed)
 
 Patents
 ======

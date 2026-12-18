@@ -2,6 +2,9 @@
 title: "BatteReverse: an integrated station for dismantling and sorting EV batteries"
 date: 2026-10-27
 permalink: /posts/2026/10/battereverse-dismantling-station/
+header:
+  og_image: posts/battereverse/dismantling-station.jpg  # social preview when the link is shared
+  teaser: posts/battereverse/dismantling-station.jpg    # thumbnail in the blog list
 tags:
   - BatteReverse
   - EV batteries

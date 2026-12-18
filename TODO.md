@@ -13,10 +13,8 @@ Things still to fill in. This file is excluded from the published site (see `exc
 - [ ] Ph.D. thesis title: the CV's active entry uses the M.Sc. thesis title
       ("Motion and trajectory planning…"); the website uses
       "Robotic Learning for Perception and Manipulation of Deformable Objects" for the Ph.D.
-- [ ] ROBOSECT: the CV says "Ex CEO & Co-Founder, 2023 – Ongoing"; the website shows
-      "Co-Founder (former CEO), 2023 – present"
 - [ ] Patent: add the title (only the number 102023000014613 is listed)
-- [ ] Optional: upload a PDF of the CV to `files/` and link it from `_pages/cv.md`
+- [x] CV PDF uploaded to `files/CV-KevinGalassi.pdf` and linked from the "CV" menu item (replace that file to update it)
 - [ ] Template sample content is still in `_talks/`, `_portfolio/`
       (hidden from the menu, but the pages are still built); delete it or replace it with your own
 
